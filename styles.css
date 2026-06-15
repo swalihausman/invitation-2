@@ -1,0 +1,311 @@
+:root {
+  --ink: #24322c;
+  --deep: #123528;
+  --leaf: #2d6b52;
+  --rose: #b96f73;
+  --gold: #c09a4a;
+  --cream: #fff8ec;
+  --paper: #fffdf7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 18% 8%, rgba(185, 111, 115, 0.2), transparent 30%),
+    radial-gradient(circle at 90% 18%, rgba(45, 107, 82, 0.2), transparent 28%),
+    linear-gradient(135deg, #fffaf0 0%, #f4fbf3 46%, #fff3f4 100%);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.invite-shell {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  overflow: hidden;
+  background: rgba(255, 253, 247, 0.74);
+  box-shadow: 0 24px 80px rgba(18, 53, 40, 0.18);
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 32px 18px;
+  isolation: isolate;
+}
+
+.hero::before {
+  position: absolute;
+  inset: 14px;
+  content: "";
+  border: 1px solid rgba(192, 154, 74, 0.55);
+  border-radius: 28px;
+  pointer-events: none;
+}
+
+.hero::after {
+  position: absolute;
+  inset: 32px;
+  content: "";
+  border: 1px solid rgba(45, 107, 82, 0.16);
+  border-radius: 999px 999px 72px 72px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero-content {
+  width: min(100%, 720px);
+  text-align: center;
+  padding: 36px 12px;
+}
+
+.eyebrow,
+.section-kicker {
+  margin: 0 0 12px;
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 700;
+  line-height: 0.95;
+}
+
+h1 {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  color: var(--deep);
+  font-size: clamp(4.2rem, 16vw, 8.8rem);
+}
+
+h1 em {
+  color: var(--rose);
+  font-family: Parisienne, cursive;
+  font-size: 0.64em;
+  font-style: normal;
+  line-height: 0.7;
+}
+
+.blessing {
+  width: min(100%, 470px);
+  margin: 22px auto 0;
+  color: rgba(36, 50, 44, 0.76);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.date-card {
+  display: inline-grid;
+  grid-template-columns: minmax(80px, 1fr) auto minmax(92px, 1fr);
+  align-items: center;
+  gap: 18px;
+  margin: 34px auto 0;
+  padding: 12px 18px;
+  color: var(--deep);
+  border-block: 1px solid rgba(192, 154, 74, 0.45);
+}
+
+.date-card span {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.date-card strong {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 3.8rem;
+  line-height: 1;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(62px, 1fr));
+  gap: 8px;
+  width: min(100%, 460px);
+  margin: 30px auto 0;
+}
+
+.countdown div {
+  min-height: 74px;
+  padding: 12px 6px;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(192, 154, 74, 0.26);
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.countdown strong {
+  display: block;
+  color: var(--deep);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.9rem;
+}
+
+.countdown span {
+  display: block;
+  color: rgba(36, 50, 44, 0.66);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.floral {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  opacity: 0.88;
+  background:
+    radial-gradient(ellipse at 48% 26%, rgba(185, 111, 115, 0.82) 0 10%, transparent 11%),
+    radial-gradient(ellipse at 65% 42%, rgba(255, 229, 219, 0.9) 0 12%, transparent 13%),
+    radial-gradient(ellipse at 35% 50%, rgba(185, 111, 115, 0.72) 0 11%, transparent 12%),
+    radial-gradient(ellipse at 58% 62%, rgba(255, 248, 236, 0.95) 0 12%, transparent 13%),
+    radial-gradient(ellipse at 28% 72%, rgba(45, 107, 82, 0.86) 0 7%, transparent 8%),
+    radial-gradient(ellipse at 78% 70%, rgba(65, 130, 96, 0.82) 0 9%, transparent 10%);
+  filter: drop-shadow(0 18px 26px rgba(18, 53, 40, 0.12));
+  pointer-events: none;
+}
+
+.floral-top {
+  top: -56px;
+  left: -54px;
+  transform: rotate(142deg);
+}
+
+.floral-bottom {
+  right: -64px;
+  bottom: -54px;
+  transform: rotate(-36deg);
+}
+
+.petals span {
+  position: absolute;
+  top: -10%;
+  width: 10px;
+  height: 16px;
+  background: rgba(185, 111, 115, 0.36);
+  border-radius: 999px 999px 999px 0;
+  animation: drift 9s linear infinite;
+}
+
+.petals span:nth-child(1) { left: 12%; animation-delay: 0s; }
+.petals span:nth-child(2) { left: 31%; animation-delay: 2s; }
+.petals span:nth-child(3) { left: 52%; animation-delay: 4s; }
+.petals span:nth-child(4) { left: 70%; animation-delay: 1s; }
+.petals span:nth-child(5) { left: 86%; animation-delay: 5s; }
+
+@keyframes drift {
+  from {
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(-34px, 110vh, 0) rotate(220deg);
+    opacity: 0;
+  }
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: rgba(192, 154, 74, 0.24);
+}
+
+.detail-block,
+.closing {
+  padding: 42px 22px;
+  text-align: center;
+  background: rgba(255, 253, 247, 0.88);
+}
+
+.detail-block h2,
+.closing h2 {
+  margin: 0;
+  color: var(--deep);
+  font-size: clamp(2.2rem, 8vw, 4rem);
+}
+
+.detail-block p:not(.section-kicker),
+.closing p {
+  margin: 12px auto 0;
+  max-width: 340px;
+  color: rgba(36, 50, 44, 0.72);
+  line-height: 1.7;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin-top: 24px;
+  padding: 0 22px;
+  color: #fffdf7;
+  background: var(--deep);
+  border: 1px solid var(--deep);
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.action.secondary {
+  color: var(--deep);
+  background: transparent;
+}
+
+.closing {
+  background:
+    linear-gradient(rgba(255, 253, 247, 0.9), rgba(255, 253, 247, 0.92)),
+    radial-gradient(circle at 20% 40%, rgba(185, 111, 115, 0.16), transparent 34%),
+    radial-gradient(circle at 80% 50%, rgba(45, 107, 82, 0.18), transparent 30%);
+}
+
+.closing h2 {
+  margin-top: 10px;
+  color: var(--rose);
+  font-family: Parisienne, cursive;
+  font-size: clamp(2.8rem, 9vw, 5.8rem);
+  font-weight: 400;
+}
+
+@media (max-width: 680px) {
+  .invite-shell {
+    box-shadow: none;
+  }
+
+  .date-card {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+  }
+
+  .floral {
+    width: 210px;
+    height: 210px;
+  }
+}
